@@ -1,46 +1,77 @@
-# Getting Started with Create React App
+# 원신 재화관리 사이트
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+원신 게임의 캐릭터 육성과 재화 관리를 위한 웹 애플리케이션입니다.
 
-## Available Scripts
+## 🎮 기능
 
-In the project directory, you can run:
+- **대시보드**: 전체 육성 상황과 목표를 한눈에 확인
+- **캐릭터 관리**: 캐릭터별 육성 정보 관리
+- **재료 관리**: 재화 보유량과 필요량 확인
+- **설정**: 사이트 테마 및 데이터 관리
 
-### `npm start`
+## 🚀 기술 스택
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- **Frontend**: React + TypeScript
+- **Routing**: React Router
+- **Styling**: CSS3 (Grid, Flexbox)
+- **Deployment**: GitHub Pages
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+## 📦 설치 및 실행
 
-### `npm test`
+### 개발 환경에서 실행
+```bash
+# 의존성 설치
+npm install
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+# 개발 서버 시작
+npm start
+```
 
-### `npm run build`
+### 프로덕션 빌드
+```bash
+# 빌드 생성
+npm run build
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+# 정적 파일 서빙 (테스트용)
+npx serve -s build
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🌐 배포
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+이 프로젝트는 GitHub Pages를 통해 배포됩니다.
 
-### `npm run eject`
+### 배포 방법
+1. GitHub에 저장소 생성
+2. `package.json`의 `homepage` 필드를 저장소 URL로 수정
+3. 다음 명령어로 배포:
+```bash
+npm run deploy
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+## 📁 프로젝트 구조
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+src/
+├── components/          # 페이지 컴포넌트
+│   ├── Dashboard.tsx   # 대시보드
+│   ├── Characters.tsx  # 캐릭터 관리
+│   ├── Materials.tsx   # 재료 관리
+│   └── Settings.tsx    # 설정
+├── App.tsx             # 메인 앱 컴포넌트
+├── App.css             # 스타일
+└── index.tsx           # 진입점
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## 🎨 디자인
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+- 반응형 디자인 (모바일/데스크톱 지원)
+- 다크 테마 기반
+- 원신 게임 스타일의 UI
 
-## Learn More
+## 📝 라이선스
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+MIT License
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🤝 기여
+
+이슈나 풀 리퀘스트를 통해 기여해주세요!
